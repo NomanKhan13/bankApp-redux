@@ -1,10 +1,11 @@
-import './store.js';
+import ProviderRedux from "./providers/ProviderRedux";
+import ProviderRouter from "./providers/ProviderRouter";
 
 function App() {
   return (
-    <>
-      <h1 className="bg-teal-400 text-white">Vite + React</h1>
-    </>
+    <ProviderRedux>
+      <ProviderRouter />
+    </ProviderRedux>
   );
 }
 
